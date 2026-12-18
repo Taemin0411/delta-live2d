@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "name": {
+    "en": "Delta Live2D Pack",
+    "zh-CN": "Delta Live2D 角色包",
+    "zh-TW": "Delta Live2D 角色包",
+    "ja": "Delta Live2D パック",
+    "ko": "델타 (Delta) Live2D 팩"
+  },
+  "description": "Delta — 42-part zero-SDK WebGL2 Live2D character pack with wavy blue-underlit hair, neck headphones, triangle clip & full AIUEO expressions.",
+  "author": "Taemin0411",
+  "license": "All-Rights-Reserved-NC",
+  "characters": [
+    {
+      "id": "delta",
+      "pack": "characters/delta/pack.json"
+    }
+  ]
+}

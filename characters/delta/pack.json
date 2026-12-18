@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "id": "delta",
+  "creator": {
+    "name": "Taemin0411",
+    "url": "https://github.com/Taemin0411"
+  },
+  "order": 100,
+  "accent": "#38BDF8",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.09,
+      "offsetY": 5.5
+    }
+  },
+  "license": "All-Rights-Reserved-NC",
+  "i18n": {
+    "zh-CN": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "蓝白机能风长发少女 · 42 件原生 RGBA",
+      "featureHint": "长波浪蓝挑染背发、挂颈耳机、三角发夹与高精五官口型",
+      "keywords": "delta 德尔塔 蓝白 外套 耳机 长发 三角发夹 switch character"
+    },
+    "zh-TW": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "藍白機能風長髮少女 · 42 件原生 RGBA",
+      "featureHint": "長波浪藍挑染背髮、掛頸耳機、三角髮夾與高精五官口型",
+      "keywords": "delta 德爾塔 藍白 外套 耳機 長髮 三角髮夾 switch character"
+    },
+    "en": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "Sky-Blue Streetwear Avatar · 42 Native RGBA Parts",
+      "featureHint": "Wavy blue-underlit hair, neck headphones, triangle clip & full AIUEO expressions",
+      "keywords": "delta jacket headphones wavy hair triangle clip avatar switch character"
+    },
+    "ja": {
+      "name": "Delta",
+      "studioTitle": "Delta Studio",
+      "tagline": "ブルーホワイト・ストリート · 42パーツ（ネイティブRGBA）",
+      "featureHint": "インナーブルーロングヘア・ヘッドホン・三角ヘアピン＆表情リップシンク",
+      "keywords": "delta デルタ ジャケット ヘッドホン ロングヘア キャラ切替"
+    },
+    "ko": {
+      "name": "델타 (Delta)",
+      "studioTitle": "Delta Studio",
+      "tagline": "스카이블루 스트리트 아바타 · 42개 네이티브 RGBA 파츠",
+      "featureHint": "블루 이너컬러 웨이브 헤어, 넥 헤드폰, 삼각 헤어핀 및 풀 표정·립싱크",
+      "keywords": "delta 델타 블루 자켓 헤드폰 웨이브 헤어 삼각핀 캐릭터 전환"
+    }
+  }
+}
